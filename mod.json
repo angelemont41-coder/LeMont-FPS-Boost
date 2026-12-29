@@ -6,3 +6,14 @@
     "developer": "angelemont41",
     "description": "Performance optimization tools for Geometry Dash Android."
 }
+{
+    "geode": "v6.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "version": "v1.0.0",
+    "id": "angelemont41.lemont-fps-boost",
+    "name": "LeMont FPS Boost",
+    "developer": "angelemont41",
+    "description": "Performance optimization tools for Geometry Dash Android."
+}
